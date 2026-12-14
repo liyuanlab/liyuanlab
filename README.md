@@ -1,55 +1,65 @@
-<p align="center"><img src="assets/banner.jpg" alt="历元 Antares · AI 投研，每个结论都可对账" width="100%"></p>
+<p align="center"><img src="assets/banner.png" alt="历元AI实验室 · LiYuanLab" width="100%"></p>
 
-<h2 align="center">历元 Antares · AI 投研，每个结论都可对账 | AI research, every call on the record.</h2>
+<h2 align="center">历元AI实验室 · LiYuanLab</h2>
 
-<p align="center">A股 · 港股 · 美股 &nbsp;|&nbsp; 量化 × 基本面多因子研究 &nbsp;|&nbsp; Quant × fundamental multi-factor research</p>
+<p align="center">AI 投资 · AI 安全 · AI 游戏开发 &nbsp;|&nbsp; AI for investing, security and game development</p>
 
 ---
 
 ### 在做什么
 
-- **[历元多因子研究系统](https://www.stock888.app)**（英文名 Antares）：自研的量化 × 基本面研究框架，覆盖 A 股、港股、美股，短线、中线、长线三个周期；以私有化部署的方式提供，只做研究工具，不提供投资信号。
-- **[规则模拟盘前向记录](https://github.com/antares-liyuan/forward-record)**：两个规则组合按真实交易规则纸面记账；每次调仓在成交前锁定决策指纹，约一个月后公开原文，任何人都能复算。
-- **方法论审计**：每个被引用的回测结论都按九条清单（前视、幸存者、成本、样本量、持有期重叠、极端值、样本外、多重检验、基准）判定能不能信；审计组件已开源为 [backtest-audit](https://github.com/antares-liyuan/backtest-audit)，方法见[技术报告 No.1](https://github.com/antares-liyuan/research-notes/blob/main/articles/2026-11-27-backtest-credibility-tech-report-01.md)。
+我们用 AI 做三件事，每件事都公开写笔记：做过的写过程和数据，没做过的明说没做过。
 
-### 研究原则
+| 方向 | 笔记仓库 | 内容 |
+|---|---|---|
+| **AI 投资** | [ai-invest-notes](https://github.com/LiYuanLab/ai-invest-notes) | AI 与量化 × 基本面研究的方法论：回测怎样才算数、选股门槛的检验、AI 在投资研究里的工具和评测。只讲方法，不涉及投资建议 |
+| **AI 安全** | [ai-security-notes](https://github.com/LiYuanLab/ai-security-notes) | 安全技术科普（密码学、漏洞、攻防赛事与行业），以及 AI 工具与智能体的评测和拆解 |
+| **AI 游戏开发** | [ai-gamedev-notes](https://github.com/LiYuanLab/ai-gamedev-notes) | 用 AI 做游戏的技术取舍与美术管线：3D H5 性能、AI 美术流程、服务端实践 |
 
-- **只用当时看得到的数据**：回测里的财报只用当时已经公告的版本，不偷看未来（point-in-time）。
-- **结论写下证伪条件**：每个判断都写清楚什么情况下算错了。
-- **失败的模型也复盘**：比如美股长线模型回测无效，照样公开记录。
-- **结果在规则之后**：模拟盘每次调仓先锁定决策指纹、再成交，事后公开供复算，杜绝事后挑选（见 forward-record）。
-- **数据对两遍**：关键数字双源复核，取不到的明确写「信息不足」。
+### 产品
 
-### 不做什么
-
-不提供投资建议、个股推荐、目标价或买卖时机；不做收益承诺。公开内容只讨论研究方法和公开数据的历史统计。
+- **[历元多因子研究系统](https://www.stock888.app)**（英文名 Antares）：实验室自研的量化 × 基本面研究框架，覆盖 A 股、港股、美股，短线、中线、长线三个周期；以私有化部署的方式提供，只做研究工具，不提供投资信号。
 
 ### 仓库
 
-**研究**
+**AI 投资**
 
 | 仓库 | 内容 |
 |---|---|
-| [research-notes](https://github.com/antares-liyuan/research-notes) | 研究专栏方法论文章：只讲方法，不涉及个股 |
-| [ipo-notes](https://github.com/antares-liyuan/ipo-notes) | 新股笔记：美股招股书中文速读、港股上市半年回头看、三地同类新股对比；只整理招股书与公告里的事实，每条注明页码 |
-| [forward-record](https://github.com/antares-liyuan/forward-record) | 规则模拟盘前向记录：每次调仓在成交前加盐哈希锁定、哈希链账本，约一个月后公开原文，任何人可用 `verify.py` 复算（纸面记账，非投资建议） |
+| [ai-invest-notes](https://github.com/LiYuanLab/ai-invest-notes) | AI投资笔记（原 research-notes）：研究方法论文章，不涉及个股推荐 |
+| [ipo-notes](https://github.com/LiYuanLab/ipo-notes) | 新股笔记：美股招股书中文速读、港股上市半年回头看、三地同类新股对比；只整理招股书与公告里的事实，每条注明页码 |
+| [forward-record](https://github.com/LiYuanLab/forward-record) | 规则模拟盘前向记录：每次调仓在成交前加盐哈希锁定、哈希链账本，约一个月后公开原文，任何人可用 `verify.py` 复算（纸面记账，非投资建议） |
+| [backtest-audit](https://github.com/LiYuanLab/backtest-audit) | 回测结论方法论审计：九条清单（前视/幸存者/成本/样本量/持有期重叠/极端值/样本外/多重检验/基准）+ 引用一致 + 文稿核对，可放进 CI（Python 标准库） |
 
-**技术笔记**
-
-| 仓库 | 内容 |
-|---|---|
-| [tech-notes](https://github.com/antares-liyuan/tech-notes) | 技术与科技观察：AI 工具、微信小程序、开发实践（首篇：微信「做个小工具」安装包观察） |
-
-**开源小工具**（都是研究系统日常在用的部件，单文件、尽量零依赖）
+**AI 安全**
 
 | 仓库 | 内容 |
 |---|---|
-| [backtest-audit](https://github.com/antares-liyuan/backtest-audit) | 回测结论方法论审计：九条清单（前视/幸存者/成本/样本量/持有期重叠/极端值/样本外/多重检验/基准）+ 引用一致 + 文稿核对，可放进 CI（Python 标准库） |
-| [tg-markdown](https://github.com/antares-liyuan/tg-markdown) | Markdown → Telegram 消息格式；表格自动转卡片，适配手机端（Python） |
-| [multi-notify](https://github.com/antares-liyuan/multi-notify) | 一个函数同时推送到 Telegram / 邮件 / 企业微信 / Server酱 / PushPlus / Bark / Webhook（Python 标准库） |
-| [wechat-mp-format](https://github.com/antares-liyuan/wechat-mp-format) | Markdown → 微信公众号编辑器可直接粘贴的排版（Python） |
-| [shared-ratelimit](https://github.com/antares-liyuan/shared-ratelimit) | 多个程序共用一个 API 账号时的共享限频器 + 调用计数（Python 标准库） |
-| [wx-cloud-relay](https://github.com/antares-liyuan/wx-cloud-relay) | 小程序云开发中转模板：境外 API 免备案接入，白名单 + 缓存 + 兜底（Node.js） |
+| [ai-security-notes](https://github.com/LiYuanLab/ai-security-notes) | AI安全笔记（原 tech-notes）：安全技术科普、AI 工具与智能体评测；附 SEO 伪装检测实验靶机 |
+
+**AI 游戏开发**
+
+| 仓库 | 内容 |
+|---|---|
+| [ai-gamedev-notes](https://github.com/LiYuanLab/ai-gamedev-notes) | AI游戏开发笔记：Cocos 3D 在 H5 上的性能取舍、用 AI 做游戏美术的流程（新开） |
+
+**开源小工具**（都是我们日常在用的部件，单文件、尽量零依赖）
+
+| 仓库 | 内容 |
+|---|---|
+| [tg-markdown](https://github.com/LiYuanLab/tg-markdown) | Markdown → Telegram 消息格式；表格自动转卡片，适配手机端（Python） |
+| [multi-notify](https://github.com/LiYuanLab/multi-notify) | 一个函数同时推送到 Telegram / 邮件 / 企业微信 / Server酱 / PushPlus / Bark / Webhook（Python 标准库） |
+| [wechat-mp-format](https://github.com/LiYuanLab/wechat-mp-format) | Markdown → 微信公众号编辑器可直接粘贴的排版（Python） |
+| [shared-ratelimit](https://github.com/LiYuanLab/shared-ratelimit) | 多个程序共用一个 API 账号时的共享限频器 + 调用计数（Python 标准库） |
+| [wx-cloud-relay](https://github.com/LiYuanLab/wx-cloud-relay) | 小程序云开发中转模板：境外 API 免备案接入，白名单 + 缓存 + 兜底（Node.js） |
+
+### 原则
+
+- **只用当时看得到的数据**：投资研究的回测只用当时已经公告的版本（point-in-time）。
+- **结论写下证伪条件**，失败的尝试也公开复盘。
+- **调研和实测分开标注**：没实测过的明说没实测。
+- **数据对两遍**：关键数字双源复核，取不到的明确写「信息不足」。
+- **不做什么**：不提供投资建议、个股推荐、目标价或买卖时机；安全内容只讲原理与防御，不提供攻击工具和未公开漏洞细节。
 
 ### 关注
 
@@ -61,4 +71,4 @@
 | 知乎 | [历元研究](https://www.zhihu.com/people/antares_liyuan) |
 | X | [@antares_liyuan](https://x.com/antares_liyuan) |
 
-<sub>研究方法讨论与公开数据的历史统计，不构成投资建议；模拟盘为纸面记账。Not financial advice.</sub>
+<sub>2026-12-14 起，GitHub 账号由 antares-liyuan 更名为 LiYuanLab，旧仓库链接自动跳转。投资相关内容为研究方法讨论与公开数据的历史统计，不构成投资建议；模拟盘为纸面记账。Not financial advice.</sub>
