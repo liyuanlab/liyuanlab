@@ -18,7 +18,11 @@
 
 ### 产品
 
-- **[历元多因子研究系统](https://www.stock888.app)**（英文名 Antares）：实验室自研的量化 × 基本面研究框架，覆盖 A 股、港股、美股，短线、中线、长线三个周期；以私有化部署的方式提供，只做研究工具，不提供投资信号。
+实验室官网：**[liyuanlab.ai](https://liyuanlab.ai)**（国内可直接访问）
+
+- **[历元智能投研系统](https://invest.liyuanlab.ai)**（原「历元多因子研究系统」，英文名 Antares）：实验室自研的量化 × 基本面研究框架，覆盖 A 股、港股、美股，短线、中线、长线三个周期；以私有化部署的方式提供，只做研究工具，不提供投资信号。
+- **[历元网络安全威胁情报系统](https://vul.liyuanlab.ai)**：汇总国产软件与 AI 工具的公开漏洞公告，每日中文简报、高危推送与资产清单匹配；只汇总已公开信息。
+- **[历元娱乐系统](https://fun.liyuanlab.ai)**：短剧备案、许可与平台榜单的每日快照与关联，AI 游戏开发实践，博主公开数据加工。
 
 ### 仓库
 
@@ -65,7 +69,7 @@
 
 | 平台 | 入口 |
 |---|---|
-| 官网 | [www.stock888.app](https://www.stock888.app) · [研究笔记](https://www.stock888.app/notes/) |
+| 官网 | [liyuanlab.ai](https://liyuanlab.ai) · [智能投研](https://invest.liyuanlab.ai) · [研究笔记](https://invest.liyuanlab.ai/notes/) |
 | 雪球 | [历元Antares](https://xueqiu.com/antares) |
 | 微信公众号 | 搜索「历元智能投研」 |
 | 知乎 | [历元研究](https://www.zhihu.com/people/antares_liyuan) |
