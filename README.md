@@ -2,13 +2,15 @@
 
 <h2 align="center">历元AI实验室 · LiYuanLab</h2>
 
-<p align="center">AI 投资 · AI 安全 · AI 游戏开发 &nbsp;|&nbsp; AI for investing, security and game development</p>
+<p align="center"><b>人类的极限 = AI的下限？</b></p>
 
 ---
 
 ### 在做什么
 
-我们用 AI 做三件事，每件事都公开写笔记：做过的写过程和数据，没做过的明说没做过。
+**「AI+人类专家」究竟能做到什么程度？跟着我们一起探寻吧！**
+
+我们重点研究AI在金融投资、网络安全&CTF网络攻击与防御、智能化游戏开发等领域的独特价值与自我改进。每个方向都公开写笔记：
 
 | 方向 | 笔记仓库 | 内容 |
 |---|---|---|
@@ -21,10 +23,10 @@
 实验室官网：**[liyuanlab.ai](https://liyuanlab.ai)**（国内可直接访问）
 
 - **[历元智能投研系统](https://invest.liyuanlab.ai)**（原「历元多因子研究系统」，英文名 Antares）：实验室自研的量化 × 基本面研究框架，覆盖 A 股、港股、美股，短线、中线、长线三个周期；以私有化部署的方式提供，只做研究工具，不提供投资信号。
+- **[历元智能游戏工坊](https://game.liyuanlab.ai)**：用 AI 做游戏，3D H5 性能、AI 美术流程与服务端实践。
 - **[历元网络安全威胁情报系统](https://vul.liyuanlab.ai)**：汇总国产软件与 AI 工具的公开漏洞公告，每日中文简报、高危推送与资产清单匹配；只汇总已公开信息。
 - **[历元短剧舆情系统](https://duanju.liyuanlab.ai)**：短剧备案、发行许可与平台榜单的每日快照，按剧名关联到出品方，生成每日市场简报。
 - **[历元自媒体舆情系统](https://creator.liyuanlab.ai)**：把博主分散在各平台的公开数据归并整理，按赛道出速览与样张。
-- **[历元智能游戏工坊](https://game.liyuanlab.ai)**：用 AI 做游戏，3D H5 性能、AI 美术流程与服务端实践。
 
 ### 仓库
 
@@ -72,9 +74,9 @@
 | 平台 | 入口 |
 |---|---|
 | 官网 | [liyuanlab.ai](https://liyuanlab.ai) · [智能投研](https://invest.liyuanlab.ai) · [研究笔记](https://invest.liyuanlab.ai/notes/) |
-| 雪球 | [历元Antares](https://xueqiu.com/antares) |
 | 微信公众号 | 搜索「历元智能投研」 |
 | 知乎 | [历元研究](https://www.zhihu.com/people/antares_liyuan) |
 | X | [@antares_liyuan](https://x.com/antares_liyuan) |
+| 雪球 | [历元Antares](https://xueqiu.com/antares) |
 
 <sub>2026-12-14 起，GitHub 账号由 antares-liyuan 更名为 LiYuanLab，旧仓库链接自动跳转。投资相关内容为研究方法讨论与公开数据的历史统计，不构成投资建议；模拟盘为纸面记账。Not financial advice.</sub>
